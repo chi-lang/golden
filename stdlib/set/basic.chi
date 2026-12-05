@@ -1,6 +1,6 @@
-import std/lang.set { emptySet, add, remove, contains, size }
+import std/lang.set { Set, emptySet, add, remove, contains, size }
 
-val s = emptySet[int]()
+val s: Set[int] = emptySet()
 
 println(s.size())
 println(s.contains(1))

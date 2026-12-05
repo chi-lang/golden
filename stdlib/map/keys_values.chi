@@ -1,7 +1,7 @@
-import std/lang.map { emptyMap, put, get, size, forEach, keys, values, mapValues }
+import std/lang.map { Map, emptyMap, put, get, size, forEach, keys, values, mapValues }
 import std/lang.array { sort }
 
-val m = emptyMap[int, int]()
+val m: Map[int, int] = emptyMap()
 m.put(1, 100)
 m.put(2, 200)
 m.put(3, 300)
